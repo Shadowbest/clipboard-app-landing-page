@@ -126,6 +126,11 @@
   }
 }
 
+.section h2 {
+  margin-block-end: var(--spacing-md);
+  font-size: var(--text-2xl);
+}
+
 /* HEADER */
 header {
   --bg-image: url("../images/bg-header-mobile.png");
@@ -169,11 +174,6 @@ header {
   text-align: center;
   padding-inline: var(--spacing-lg);
 
-  h2 {
-    margin-block-end: var(--spacing-md);
-    font-size: calc(var(--text-base) * 1.75);
-  }
-
   & > p {
     margin-block-end: var(--spacing-3xl);
   }
@@ -196,4 +196,37 @@ header {
 .snippets-features p {
   inline-size: 30ch;
   margin-inline: auto;
+}
+
+/* APP PROMOTION */
+.promotion {
+  padding-inline: var(--spacing-lg);
+  text-align: center;
+
+  p {
+    margin-block-end: var(--spacing-3xl);
+  }
+}
+
+/* WORKFLOW */
+.workflow {
+  text-align: center;
+}
+
+.workflow .lead {
+  margin-block-end: var(--spacing-4xl);
+}
+
+.workflow-tools {
+  display: grid;
+  gap: var(--spacing-3xl);
+
+  img {
+    margin-inline: auto;
+  }
+
+  h3 {
+    margin-block: var(--spacing-3xl) var(--spacing-lg);
+    font-size: var(--text-xl);
+  }
 }
