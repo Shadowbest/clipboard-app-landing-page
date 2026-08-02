@@ -2,7 +2,9 @@
 :root {
   /* colors */
   --primary: 171 66 44;
+  --primary-dark: 170 66 38;
   --secondary: 233 100 69;
+  --secondary-dark: 233 44 55;
   --neutral-500: 201 11 66;
   --neutral-700: 210 10 33;
 
@@ -28,7 +30,7 @@
   --text-5xl: 3rem;
 }
 
-@layer defaults, utilities;
+@layer defaults, components, utilities;
 
 @layer defaults {
   *,
@@ -48,7 +50,7 @@
   h2,
   h3 {
     color: hsl(var(--neutral-700));
-    line-height: 1;
+    line-height: 1.4;
   }
 
   h1,
@@ -75,6 +77,30 @@
   }
 }
 
+@layer components {
+  .btn {
+    display: block;
+    padding: calc(var(--spacing-md) * 0.75);
+    border-block-end: 4px solid var(--border-clr, hsl(var(--neutral-700)));
+    border-radius: 50em;
+    color: white;
+    background-color: var(--bg-clr, hsl(var(--neutral-700)));
+    text-align: center;
+    font-size: var(--text-lg);
+    font-weight: 600;
+  }
+
+  .btn-primary {
+    --bg-clr: hsl(var(--primary));
+    --border-clr: hsl(var(--primary-dark));
+  }
+
+  .btn-secondary {
+    --bg-clr: hsl(var(--secondary));
+    --border-clr: hsl(var(--secondary-dark));
+  }
+}
+
 @layer utilities {
   .sr-only {
     clip: rect(1px, 1px, 1px, 1px);
@@ -91,4 +117,41 @@
     width: min(80%, 1140px);
     margin-inline: auto;
   }
+}
+
+/* HEADER */
+header {
+  --bg-image: url("../images/bg-header-mobile.png");
+  min-block-size: 25rem;
+  padding: var(--spacing-xl) var(--spacing-lg);
+  background-image: var(--bg-image);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+}
+
+.header-content {
+  display: grid;
+  row-gap: var(--spacing-2xl);
+  margin-block-start: var(--spacing-4xl);
+
+  & > img {
+    justify-self: center;
+  }
+}
+
+.header-content h1 {
+  margin-block: 0 var(--spacing-lg);
+}
+
+.header-content p {
+  inline-size: 30ch;
+  margin-inline: auto;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
 }
