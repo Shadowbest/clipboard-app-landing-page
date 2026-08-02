@@ -230,3 +230,11 @@ header {
     font-size: var(--text-xl);
   }
 }
+
+/* SPONSORS */
+.sponsors-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  justify-items: center;
+  gap: var(--spacing-3xl);
+}
