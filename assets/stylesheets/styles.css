@@ -248,3 +248,38 @@ header {
     margin-block-end: var(--spacing-2xl);
   }
 }
+
+/* FOOTER */
+footer {
+  padding: var(--spacing-2xl);
+  background-color: hsl(var(--neutral-500) / 0.15);
+  text-align: center;
+}
+
+footer > .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-2xl);
+}
+
+.footer-logo {
+  inline-size: 58px;
+  block-size: 58px;
+}
+
+.site-links {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+}
+
+.site-links a {
+  color: hsl(var(--neutral-700));
+  font-size: var(--text-lg);
+}
+
+.social-links {
+  display: flex;
+  gap: var(--spacing-2xl);
+}
