@@ -122,7 +122,7 @@
 
   .section {
     padding-block: var(--spacing-xl);
-    margin-block: var(--spacing-4xl);
+    margin-block: calc(var(--spacing-md) * 8);
   }
 }
 
