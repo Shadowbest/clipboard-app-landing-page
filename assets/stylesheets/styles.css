@@ -82,6 +82,7 @@
 @layer components {
   .btn {
     display: block;
+    min-inline-size: 13.125rem;
     padding: var(--spacing-sm);
     border-block-end: 4px solid var(--border-clr, hsl(var(--neutral-700)));
     border-radius: 50em;
