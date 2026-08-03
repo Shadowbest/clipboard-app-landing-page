@@ -238,3 +238,13 @@ header {
   justify-items: center;
   gap: var(--spacing-3xl);
 }
+
+/* CALL TO ACTION */
+.cta {
+  padding: var(--spacing-xl) var(--spacing-lg);
+  text-align: center;
+
+  > p {
+    margin-block-end: var(--spacing-2xl);
+  }
+}
