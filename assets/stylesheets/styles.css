@@ -283,3 +283,25 @@ footer > .container {
   display: flex;
   gap: var(--spacing-2xl);
 }
+
+
+/* MEDIA QUERIES */
+@media screen and (width >= 48em) {
+  header {
+    --bg-image: url("../images/bg-header-desktop.png");
+  }
+
+  .header-content h1 {
+    font-size: var(--text-6xl);
+  }
+
+  .header-content p {
+    inline-size: 52ch;
+    font-size: var(--text-lg);
+  }
+
+  .buttons {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
