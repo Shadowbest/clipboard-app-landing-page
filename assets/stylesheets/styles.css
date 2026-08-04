@@ -77,6 +77,12 @@
     block-size: auto;
     object-fit: cover;
   }
+
+  @media screen and (width >= 48em) {
+    body {
+      line-height: 1.8;
+    }
+  }
 }
 
 @layer components {
@@ -270,8 +276,7 @@ footer > .container {
 }
 
 .site-links {
-  display: flex;
-  flex-direction: column;
+  display: grid;
   gap: var(--spacing-xl);
 }
 
@@ -282,12 +287,23 @@ footer > .container {
 
 .social-links {
   display: flex;
+  align-items: center;
   gap: var(--spacing-2xl);
 }
 
 
 /* MEDIA QUERIES */
 @media screen and (width >= 48em) {
+  .section h2 {
+    font-size: var(--text-4xl);
+  }
+
+  .section h2 + p {
+    inline-size: 60ch;
+    margin-inline: auto;
+    font-size: var(--text-lg);
+  }
+
   header {
     --bg-image: url("../images/bg-header-desktop.png");
   }
@@ -304,5 +320,72 @@ footer > .container {
   .buttons {
     flex-direction: row;
     justify-content: center;
+  }
+
+  /* SNIPPETS */
+  .snippets-features {
+    display: grid;
+    gap: calc(var(--spacing-md) * 8);
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+
+  .snippets-features img {
+    inline-size: 100%;
+    margin: 0;
+  }
+
+  .snippets-features .features {
+    margin-block-end: var(--spacing-3xl);
+    text-align: start;
+    
+    p {
+      inline-size: 36ch;
+      margin-inline: initial;
+      font-size: var(--text-base);
+    }
+  }
+
+  /* APP PROMOTION */
+  .promotion > p {
+    margin-block-end: var(--spacing-4xl);
+  }
+
+  .promotion img {
+    margin-inline: auto;
+  }
+
+  /* WORKFLOW */
+  .workflow-tools {
+    grid-template-columns: repeat(3, 1fr); 
+
+    & h3 {
+      margin-block: var(--spacing-xl) var(--spacing-md);
+    }
+  }
+
+  /* FOOTER */
+  footer > .container {
+    flex-direction: row;
+    gap: 8rem;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .site-links {
+    grid-auto-flow: column;
+    row-gap: var(--spacing-sm);
+    column-gap: var(--spacing-4xl);
+    grid-template-rows: repeat(2, 1fr);
+    margin-inline-end: auto;
+    text-align: start;
+
+    a {
+      font-size: calc(var(--text-base) * 1.15);
+    }
+  }
+
+  .social-links {
+    gap: var(--spacing-xl);
   }
 }
