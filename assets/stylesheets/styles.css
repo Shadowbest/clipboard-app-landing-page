@@ -108,6 +108,12 @@
     --bg-clr: hsl(var(--secondary));
     --border-clr: hsl(var(--secondary-dark));
   }
+
+  @media screen and (width >= 48em) {
+    .btn:hover {
+      opacity: 0.6;
+    }
+  }
 }
 
 @layer utilities {
@@ -383,9 +389,17 @@ footer > .container {
     a {
       font-size: calc(var(--text-base) * 1.15);
     }
+
+    a:hover {
+      color: hsl(var(--primary));
+    }
   }
 
   .social-links {
     gap: var(--spacing-xl);
+
+    a:hover svg {
+      fill: hsl(var(--primary));
+    }
   }
 }
