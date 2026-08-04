@@ -295,6 +295,10 @@ footer > .container {
   display: flex;
   align-items: center;
   gap: var(--spacing-2xl);
+
+  a {
+    fill: hsl(var(--neutral-700));
+  }
 }
 
 
