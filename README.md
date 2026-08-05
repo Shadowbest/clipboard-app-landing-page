@@ -30,8 +30,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Solution page](https://www.frontendmentor.io/solutions/mobile-first-landing-page-with-grid-and-flexbox-JYJhEuaWsm)
+- Live Site URL: [Live Site](https://shadowbest.github.io/clipboard-app-landing-page/)
 
 ## My process
 
@@ -47,7 +47,7 @@ Users should be able to:
 
 In this project I learned how to focus on one section at a time in large webpage.
 Creating some utilities and labeling sections with ARIA attributes for better
-accessbility.
+accessibility.
 
 
 ### Continued development
