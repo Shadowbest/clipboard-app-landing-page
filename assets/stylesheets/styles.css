@@ -40,6 +40,10 @@
     box-sizing: inherit;
   }
 
+  html {
+    box-sizing: border-box;
+  }
+
   body {
     margin: 0;
     color: hsl(var(--neutral-500));
